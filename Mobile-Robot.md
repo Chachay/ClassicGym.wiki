@@ -24,3 +24,16 @@ Num | Action | Min | Max
 
 ## Reward
 Reward is ![formula](https://latex.codecogs.com/svg.latex?%5CVert%20q%20-%20q_{ref}%20%5CVert_2%5E2%20%2B%200.1%20*%20%5CVert%20u%20%5CVert_2%5E2), where q is robot state and u is action. The target is [0m, 0m, 0rad].
+
+## Starting State
+Uniform random values in the range below. Otherwise zeros.
+
+Num | Observation | Min | Max
+---|---|---|---
+0 | Robot X Position [m] | -2 | 2 
+1 | Robot Y Position [m] | -2 | 2 
+2 | Robot Angle [rad] | - &pi;  | &pi;
+
+## Episode Termination
+1. Observation states are out of range
+2. Episode length is greater than 1200 (60sec in 20Hz)
