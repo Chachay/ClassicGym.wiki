@@ -23,4 +23,4 @@ Num | Action | Min | Max
 1 | Left Wheel Speed [m/s] | -0.5 |  0.5
 
 ## Reward
-Reward is ![formula](https://latex.codecogs.com/svg.latex?%5CVert%20q%20-%20q_target%20%5CVert_2%5E2%20%2B%200.1%20*%20%5CVert%20u%20%5CVert_2%5E2), where q is robot state and u is action. The target is [0m, 0m, 0rad].
+Reward is ![formula](https://latex.codecogs.com/svg.latex?%5CVert%20q%20-%20q_{ref}%20%5CVert_2%5E2%20%2B%200.1%20*%20%5CVert%20u%20%5CVert_2%5E2), where q is robot state and u is action. The target is [0m, 0m, 0rad].
