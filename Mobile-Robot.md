@@ -1,5 +1,5 @@
 # Mobile Robot
--name: mobile-v0
+- name: mobile-v0
 
 Roomba like mobile robot
 
