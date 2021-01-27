@@ -8,7 +8,7 @@ Type: Box(4)
 
 Num | Observation | Min | Max
 ---|---|---|---
-0 | Cart Position [m] | -10 | 10 
+0 | Cart Position [m] | -3| 3
 1 | Pole Angle [rad] | - 2&pi;  | 2&pi;
 2 | Cart Velocity [m/s] | -10 | 10
 3 | Pole Joint Velocity [rad/s] | -10 | 10 
